@@ -1,1 +1,1 @@
-Welcome to the piipcam wiki!
+XiaoPi is an open source home security camera.
