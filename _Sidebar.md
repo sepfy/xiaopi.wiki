@@ -1,8 +1,7 @@
 ## Getting Started
 
-* [Hardware](https://github.com/sepfy/piipcam/wiki/Hardware)
-* [Installation](https://github.com/sepfy/piipcam/wiki/Installation)
-
+* [Hardware](https://github.com/sepfy/xiaopi/wiki/Hardware)
+* [Installation](https://github.com/sepfy/xiaopi/wiki/Installation)
 
 ## Network
 * [WiFi Access Point](https://github.com/sepfy/xiaopi/wiki/WiFi-Access-Point)
@@ -10,7 +9,8 @@
 * [USB Ethernet](https://github.com/sepfy/xiaopi/wiki/USB-Ethernet)
 
 ## Camera
-* [RTSP Streaming](https://github.com/sepfy/piipcam/wiki/Evaluation)
+* [RTSP Streaming](https://github.com/sepfy/xiaopi/wiki/Evaluation)
 
 ## Others
-* [Latancy](https://github.com/sepfy/piipcam/wiki/Others)
+* [Latancy](https://github.com/sepfy/xiaopi/wiki/Others)
+* [Development](https://github.com/sepfy/xiaopi/wifi/Development)
