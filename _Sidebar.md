@@ -13,4 +13,4 @@
 
 ## Others
 * [Latancy](https://github.com/sepfy/xiaopi/wiki/Others)
-* [Development](https://github.com/sepfy/xiaopi/wifi/Development)
+* [Development](https://github.com/sepfy/xiaopi/wiki/Development)
