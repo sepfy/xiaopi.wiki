@@ -9,7 +9,8 @@
 * [USB Ethernet](https://github.com/sepfy/xiaopi/wiki/USB-Ethernet)
 
 ## Camera
-* [RTSP Streaming](https://github.com/sepfy/xiaopi/wiki/Evaluation)
+* [RTSP](https://github.com/sepfy/xiaopi/wiki/Evaluation)
+* [WebRTC](https://github.com/sepfy/xiaopi/wiki/WebRTC)
 
 ## Others
 * [Latancy](https://github.com/sepfy/xiaopi/wiki/Others)
